@@ -27,4 +27,6 @@ Ver instrucciones en el README de la práctica 3 que se encuentra en [`practica3
 Los programas se encuentran en la carpeta  [`practica4/src`](practica4/src).
 Ver instrucciones en el README de la práctica 4 que se encuentra en [`practica4/README.md`](practica4/README.md).
 
-
+## Práctica 5
+Los programas se encuentran en la carpeta  [`practica5/src`](practica5/src).
+Ver instrucciones en el README de la práctica 5 que se encuentra en [`practica5/README.md`](practica5/README.md).
