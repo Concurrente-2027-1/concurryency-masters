@@ -1,7 +1,7 @@
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
 
-public class Exec {
+public class ExecCoexistentWritersLock {
     
     private static void taskR(CoexistentWritersLock rw) {
         String threadName = Thread.currentThread().getName();
